@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: calendar\n"
-"Report-Msgid-Bugs-To: https://github.com/cutefishos/calendar/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/Morii-OS/mori-calendar/issues\n"
 "POT-Creation-Date: 2026-11-20 18:46+0800\n"
 "PO-Revision-Date: 2026-12-03 21:16+0100\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
